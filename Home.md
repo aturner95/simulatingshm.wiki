@@ -1,6 +1,6 @@
 Welcome to the simulatingshm wiki!
 
-Users can add multiple runs to a table, which then loops round and plots these simulations on the same plot. The intention is to visually demonstrate how changing variables affects the oscillation.
+Users can add multiple runs to a table, which then loops round and plots these simulations on the same axis. The intention is to visually demonstrate how changing variables affects oscillation.
 
 ![smh_demo](https://user-images.githubusercontent.com/67835901/87139493-fd13b980-c297-11ea-9faf-5048dbb37b14.png)
 
